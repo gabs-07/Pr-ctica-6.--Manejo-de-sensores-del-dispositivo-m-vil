@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta IPN Guinda -->
+    <color name="ipn_guinda">#6D1130</color>
+    <color name="ipn_guinda_dark">#4A0B20</color>
+    <color name="ipn_guinda_light">#9E2B50</color>
+    <color name="ipn_guinda_surface">#F9F0F3</color>
+
+    <!-- Paleta ESCOM Azul -->
+    <color name="escom_azul">#003B6F</color>
+    <color name="escom_azul_dark">#002347</color>
+    <color name="escom_azul_light">#1565C0</color>
+    <color name="escom_azul_surface">#EEF4FF</color>
+
+    <!-- Comunes -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="gray_dark">#424242</color>
+
+    <!-- Estado sensores -->
+    <color name="sensor_active">#4CAF50</color>
+    <color name="sensor_inactive">#F44336</color>
+    <color name="sensor_warning">#FF9800</color>
+
+    <!-- Bluetooth -->
+    <color name="bt_connected">#2196F3</color>
+    <color name="bt_disconnected">#9E9E9E</color>
+    <color name="bt_error">#F44336</color>
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================== TEMA GUINDA (IPN) – CLARO ===================== -->
+    <style name="Theme.P6Guinda" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/ipn_guinda</item>
+        <item name="colorPrimaryVariant">@color/ipn_guinda_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/ipn_guinda_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/ipn_guinda_surface</item>
+        <item name="colorOnSurface">@color/gray_dark</item>
+        <item name="android:colorBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/ipn_guinda_dark</item>
+        <item name="android:navigationBarColor">@color/ipn_guinda</item>
+    </style>
+
+    <!-- ===================== TEMA AZUL (ESCOM) – CLARO ===================== -->
+    <style name="Theme.P6Azul" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/escom_azul</item>
+        <item name="colorPrimaryVariant">@color/escom_azul_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/escom_azul_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/escom_azul_surface</item>
+        <item name="colorOnSurface">@color/gray_dark</item>
+        <item name="android:colorBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/escom_azul_dark</item>
+        <item name="android:navigationBarColor">@color/escom_azul</item>
+    </style>
+
+    <!-- Estilo base para CardView -->
+    <style name="CardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+
+    <!-- Estilo para botones primarios -->
+    <style name="ButtonPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Estilo para ítems de sensor -->
+    <style name="SensorCard" parent="CardStyle">
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">8dp</item>
+    </style>
+
+</resources>

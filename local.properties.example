@@ -1,0 +1,5 @@
+# Copia este archivo como "local.properties" y ajusta la ruta a tu SDK de Android.
+# NUNCA subas local.properties a GitHub (ya está en .gitignore).
+sdk.dir=/Users/TU_USUARIO/Library/Android/sdk          # macOS
+# sdk.dir=C\:\\Users\\TU_USUARIO\\AppData\\Local\\Android\\Sdk   # Windows
+# sdk.dir=/home/TU_USUARIO/Android/Sdk                           # Linux

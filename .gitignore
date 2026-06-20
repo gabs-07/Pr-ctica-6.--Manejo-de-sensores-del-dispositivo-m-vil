@@ -1,0 +1,30 @@
+# Android Studio / IDEA
+*.iml
+.gradle/
+.idea/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs — nunca se suben
+build/
+app/build/
+
+# Keystores y credenciales
+*.jks
+*.keystore
+keystore.properties
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# ProGuard
+proguard/
+
+# NDK
+*.so
+
+# Gradle wrapper jar — se puede subir o no; lo incluimos para facilitar clones
+# gradle/wrapper/gradle-wrapper.jar

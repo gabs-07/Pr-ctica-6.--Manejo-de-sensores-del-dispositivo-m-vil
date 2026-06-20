@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">P6 – ESCOM IPN</string>
+
+    <!-- Menú principal -->
+    <string name="menu_file_manager">Gestor de Archivos</string>
+    <string name="menu_bluetooth_share">Compartir por Bluetooth</string>
+    <string name="menu_bt_browser">Navegador Bluetooth</string>
+    <string name="menu_sensors">Sensores</string>
+    <string name="menu_settings">Configuración</string>
+
+    <!-- Temas -->
+    <string name="theme_guinda">Tema Guinda (IPN)</string>
+    <string name="theme_azul">Tema Azul (ESCOM)</string>
+    <string name="theme_system">Seguir sistema</string>
+    <string name="dark_mode">Modo oscuro</string>
+    <string name="light_mode">Modo claro</string>
+
+    <!-- Sensores -->
+    <string name="sensor_accelerometer">Acelerómetro</string>
+    <string name="sensor_gyroscope">Giroscopio</string>
+    <string name="sensor_light">Sensor de Luz</string>
+    <string name="sensor_proximity">Sensor de Proximidad</string>
+    <string name="sensor_magnetometer">Magnetómetro</string>
+    <string name="sensor_barometer">Barómetro</string>
+    <string name="sensor_not_available">Sensor no disponible</string>
+    <string name="sensor_enabled">Habilitado</string>
+    <string name="sensor_disabled">Deshabilitado</string>
+    <string name="sensor_real_time">Datos en tiempo real</string>
+
+    <!-- Gestor de Archivos -->
+    <string name="file_manager_title">Gestor de Archivos</string>
+    <string name="protected_folder">Carpeta protegida</string>
+    <string name="biometric_prompt_title">Autenticación requerida</string>
+    <string name="biometric_prompt_subtitle">Usa tu huella dactilar para acceder</string>
+    <string name="biometric_prompt_cancel">Cancelar</string>
+    <string name="biometric_success">Acceso concedido</string>
+    <string name="biometric_error">Error de autenticación</string>
+    <string name="shake_to_sort">Agita el dispositivo para ordenar archivos</string>
+    <string name="tilt_detected">Inclinación detectada</string>
+
+    <!-- Bluetooth General -->
+    <string name="bt_title">Bluetooth</string>
+    <string name="bt_enable">Activar Bluetooth</string>
+    <string name="bt_scanning">Buscando dispositivos…</string>
+    <string name="bt_scan">Buscar dispositivos</string>
+    <string name="bt_connected">Conectado</string>
+    <string name="bt_disconnected">Desconectado</string>
+    <string name="bt_connecting">Conectando…</string>
+    <string name="bt_not_supported">Bluetooth no disponible</string>
+    <string name="bt_pair_first">Empareja el dispositivo primero en Configuración</string>
+
+    <!-- Transferencia de archivos BT -->
+    <string name="bt_share_title">Compartir Archivos</string>
+    <string name="bt_send_file">Enviar archivo</string>
+    <string name="bt_receive">Recibir archivos</string>
+    <string name="bt_transfer_progress">Transferencia: %1$d%%</string>
+    <string name="bt_transfer_complete">Transferencia completada</string>
+    <string name="bt_transfer_failed">Transferencia fallida</string>
+    <string name="bt_transfer_cancelled">Transferencia cancelada</string>
+    <string name="bt_cancel_transfer">Cancelar transferencia</string>
+    <string name="bt_history">Historial de transferencias</string>
+    <string name="bt_no_history">Sin transferencias</string>
+
+    <!-- Navegador BT -->
+    <string name="browser_title">Navegador Bluetooth</string>
+    <string name="browser_server_mode">Modo Servidor</string>
+    <string name="browser_client_mode">Modo Cliente</string>
+    <string name="browser_server_waiting">Esperando cliente…</string>
+    <string name="browser_address_hint">Ingresa una URL</string>
+    <string name="browser_go">Ir</string>
+    <string name="browser_back">Atrás</string>
+    <string name="browser_forward">Adelante</string>
+    <string name="browser_bookmarks">Favoritos</string>
+    <string name="browser_history">Historial</string>
+    <string name="browser_incognito">Modo incógnito</string>
+    <string name="browser_low_data">Modo ahorro de datos</string>
+    <string name="browser_insecure_warning">⚠️ Conexión no segura</string>
+
+    <!-- Permisos -->
+    <string name="permission_rationale_bt">Se necesita permiso de Bluetooth para conectar dispositivos</string>
+    <string name="permission_rationale_storage">Se necesita acceso al almacenamiento para gestionar archivos</string>
+    <string name="permission_rationale_location">Se necesita ubicación para descubrir dispositivos Bluetooth</string>
+    <string name="permission_denied">Permiso denegado. Ve a Configuración para habilitarlo.</string>
+
+    <!-- Errores comunes -->
+    <string name="error_generic">Ocurrió un error inesperado</string>
+    <string name="error_bt_failed">No se pudo establecer conexión Bluetooth</string>
+    <string name="error_file_not_found">Archivo no encontrado</string>
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="retry">Reintentar</string>
+    <string name="close">Cerrar</string>
+</resources>

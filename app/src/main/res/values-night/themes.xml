@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================== TEMA GUINDA (IPN) – OSCURO ===================== -->
+    <style name="Theme.P6Guinda" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/ipn_guinda_light</item>
+        <item name="colorPrimaryVariant">@color/ipn_guinda</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/ipn_guinda_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:colorBackground">#121212</item>
+        <item name="android:statusBarColor">#1E1E1E</item>
+        <item name="android:navigationBarColor">#121212</item>
+    </style>
+
+    <!-- ===================== TEMA AZUL (ESCOM) – OSCURO ===================== -->
+    <style name="Theme.P6Azul" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/escom_azul_light</item>
+        <item name="colorPrimaryVariant">@color/escom_azul</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/escom_azul_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:colorBackground">#121212</item>
+        <item name="android:statusBarColor">#1E1E1E</item>
+        <item name="android:navigationBarColor">#121212</item>
+    </style>
+
+</resources>
